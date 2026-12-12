@@ -1,0 +1,35 @@
+{
+  "categories": [
+    { "id": "produce", "name": "Fruit & Veg", "icon": "nutrition", "color": "#16A34A" },
+    { "id": "dairy", "name": "Dairy & Eggs", "icon": "egg", "color": "#EAB308" },
+    { "id": "bakery", "name": "Bakery", "icon": "pizza", "color": "#D97706" },
+    { "id": "meat", "name": "Meat & Fish", "icon": "fish", "color": "#DC2626" },
+    { "id": "pantry", "name": "Pantry", "icon": "basket", "color": "#A16207" },
+    { "id": "frozen", "name": "Frozen", "icon": "snow", "color": "#0EA5E9" },
+    { "id": "drinks", "name": "Drinks", "icon": "wine", "color": "#7C3AED" },
+    { "id": "snacks", "name": "Snacks", "icon": "ice-cream", "color": "#EC4899" },
+    { "id": "household", "name": "Household", "icon": "home", "color": "#64748B" },
+    { "id": "personal", "name": "Personal care", "icon": "happy", "color": "#14B8A6" },
+    { "id": "electronics", "name": "Electronics", "icon": "hardware-chip", "color": "#334155" },
+    { "id": "other", "name": "Other", "icon": "pricetag", "color": "#94A3B8" }
+  ],
+  "keywords": {
+    "produce": ["apple", "banana", "orange", "lemon", "lime", "tomato", "potato", "onion", "garlic", "carrot", "lettuce", "spinach", "cucumber", "pepper", "avocado", "grape", "berry", "strawberr", "mango", "broccoli", "mushroom", "herb", "parsley", "mint", "fruit", "vegetable", "zucchini", "eggplant"],
+    "dairy": ["milk", "cheese", "yogurt", "yoghurt", "butter", "cream", "egg", "labneh"],
+    "bakery": ["bread", "bagel", "croissant", "bun", "tortilla", "pita", "cake", "muffin", "baguette"],
+    "meat": ["chicken", "beef", "lamb", "pork", "turkey", "fish", "salmon", "tuna", "shrimp", "mince", "sausage", "steak"],
+    "pantry": ["rice", "pasta", "flour", "sugar", "salt", "oil", "vinegar", "sauce", "beans", "lentil", "cereal", "oat", "honey", "jam", "coffee", "tea", "spice", "canned", "soup", "noodle"],
+    "frozen": ["frozen", "ice cream", "peas", "pizza"],
+    "drinks": ["water", "juice", "soda", "cola", "beer", "wine", "sparkling"],
+    "snacks": ["chips", "crisps", "chocolate", "cookie", "biscuit", "nuts", "popcorn", "candy"],
+    "household": ["detergent", "soap", "sponge", "paper", "towel", "tissue", "trash", "bag", "foil", "battery", "bulb", "cleaner", "bleach"],
+    "personal": ["shampoo", "toothpaste", "toothbrush", "deodorant", "razor", "lotion", "conditioner"],
+    "electronics": ["cable", "charger", "headphone", "adapter", "usb", "mouse", "keyboard", "hdmi"]
+  },
+  "units": ["pcs", "kg", "g", "L", "ml", "pack", "dozen", "bottle", "can", "box"],
+  "onboarding": [
+    { "icon": "cart", "title": "Lists for every trip", "body": "Supermarket, electronics, home. Create as many lists as you need and duplicate the ones you repeat." },
+    { "icon": "flash", "title": "Add items in a second", "body": "Type “2 kg apples” and Basket fills in the quantity, unit and aisle. Suggestions come from your past lists." },
+    { "icon": "checkmark-done", "title": "Shopping mode", "body": "Big checkboxes, purchased items move out of the way, and totals update as you go. Works with no signal." }
+  ]
+}
